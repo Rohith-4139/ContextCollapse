@@ -1,0 +1,5 @@
+{
+  "essential_context": ["Offline support", "Latency <200ms", "Android platform"],
+  "token_reduction": "65%",
+  "reasoning_integrity": "High"
+}

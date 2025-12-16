@@ -1,0 +1,1 @@
+Large Context → Gemini Reasoning → Context Distillation → Reasoning-Ready Context

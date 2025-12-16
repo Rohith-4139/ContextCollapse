@@ -1,0 +1,1 @@
+System must work offline. Latency under 200ms. Android platform.
